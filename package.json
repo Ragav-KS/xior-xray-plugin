@@ -33,18 +33,18 @@
     "test": "vitest"
   },
   "devDependencies": {
-    "@commitlint/cli": "^20.5.0",
-    "@commitlint/config-conventional": "^21.0.2",
-    "@commitlint/types": "^19.8.1",
-    "@eslint/js": "^9.31.0",
-    "@ragav-ks/commitlint-plugin-imperative": "^1.0.1",
-    "eslint": "^10.4.1",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
+    "@eslint/js": "^10.0.1",
+    "@ragav-ks/commitlint-plugin-imperative": "^1.2.1",
+    "eslint": "^10.17.0",
     "husky": "^9.1.7",
-    "prettier": "^3.6.2",
-    "prettier-plugin-packagejson": "^2.5.19",
-    "typescript": "^5.8.3",
-    "typescript-eslint": "^8.37.0",
-    "vitest": "^4.1.0"
+    "prettier": "^3.10.2",
+    "prettier-plugin-packagejson": "^3.1.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "aws-xray-sdk": "3.x",
